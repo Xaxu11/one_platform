@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="OneCreativity — connect clients, studios, and freelancers with booking, escrow payments, and progress tracking." />
+  <title>OneCreativity | Home</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Skip link for accessibility -->
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="OneCreativity Home">
+        <span class="brand__mark" aria-hidden="true">OC</span>
+        <span class="brand__text">OneCreativity</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a class="nav__link active" href="index.html">Home</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link" href="contact.html">Contact</a>
+        <a class="btn btn--sm btn--ghost" href="contact.html">Request a Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <p class="badge">Creative Marketplace • Booking • Escrow</p>
+          <h1>Build, book, and deliver creative work—without chaos.</h1>
+          <p class="muted">
+            OneCreativity connects <strong>clients</strong>, <strong>studios</strong>, and <strong>freelancers</strong>
+            with a clear workflow: discover → request → escrow → progress tracking → delivery → rating.
+          </p>
+
+          <div class="hero__actions">
+            <a class="btn" href="contact.html">Start a Booking</a>
+            <a class="btn btn--ghost" href="#how">How it works</a>
+          </div>
+
+          <div class="stats" aria-label="Platform highlights">
+            <div class="stat">
+              <span class="stat__num">3</span>
+              <span class="stat__label">User roles</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">5</span>
+              <span class="stat__label">Workflow steps</span>
+            </div>
+            <div class="stat">
+              <span class="stat__num">1</span>
+              <span class="stat__label">Trusted platform</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__card" role="img" aria-label="A preview card showing booking workflow features">
+          <div class="card">
+            <div class="card__top">
+              <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+              <span class="card__title">Booking Preview</span>
+            </div>
+            <div class="card__body">
+              <div class="pill-row">
+                <span class="pill">Client</span>
+                <span class="pill">Studio</span>
+                <span class="pill">Freelancer</span>
+              </div>
+
+              <ol class="steps">
+                <li><span class="steps__k">1</span> Request details + budget</li>
+                <li><span class="steps__k">2</span> Accept + timeline</li>
+                <li><span class="steps__k">3</span> Escrow secured</li>
+                <li><span class="steps__k">4</span> Track milestones</li>
+                <li><span class="steps__k">5</span> Deliver + review</li>
+              </ol>
+
+              <div class="progress">
+                <div class="progress__label">
+                  <span>Milestone 2/4</span>
+                  <span class="muted">50%</span>
+                </div>
+                <div class="progress__bar" aria-hidden="true">
+                  <div class="progress__fill" style="width:50%"></div>
+
+</div>
+              </div>
+
+              <a class="btn btn--sm" href="contact.html">Create Request</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section__head">
+          <h2>How OneCreativity works</h2>
+          <p class="muted">A simple, instructor-friendly flow you can explain easily.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="feature">
+            <h3>1) Discover</h3>
+            <p class="muted">Browse services, studios, and freelancers by skill, price, and rating.</p>
+          </article>
+
+          <article class="feature">
+            <h3>2) Request</h3>
+            <p class="muted">Send a booking request with requirements, references, deadline, and budget.</p>
+          </article>
+
+          <article class="feature">
+            <h3>3) Secure payment</h3>
+            <p class="muted">Escrow holds the budget safely until milestones are approved.</p>
+          </article>
+
+          <article class="feature">
+            <h3>4) Track progress</h3>
+            <p class="muted">Milestones + status updates make delivery transparent and predictable.</p>
+          </article>
+
+          <article class="feature">
+            <h3>5) Deliver & review</h3>
+            <p class="muted">Final delivery, ratings, and feedback build trust and improve matching.</p>
+          </article>
+
+          <article class="feature feature--accent">
+            <h3>Why it’s different</h3>
+            <p class="muted">Fewer misunderstandings, fewer payment issues, and better quality control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section section--alt">
+      <div class="container">
+        <div class="section__head">
+          <h2>Popular services</h2>
+          <p class="muted">Examples your instructor can quickly understand.</p>
+        </div>
+
+        <div class="grid-3">
+          <article class="card-s">
+            <h3>Photography</h3>
+            <p class="muted">Events, portraits, product shoots, editing.</p>
+            <span class="tag">Studio/Freelancer</span>
+          </article>
+          <article class="card-s">
+            <h3>Video & Motion</h3>
+            <p class="muted">Short ads, reels, documentaries, animations.</p>
+            <span class="tag">Milestones</span>
+          </article>
+          <article class="card-s">
+            <h3>Design</h3>
+            <p class="muted">Branding, posters, UI design, social media kits.</p>
+            <span class="tag">Rating + reviews</span>
+          </article>
+        </div>
+
+        <div class="cta">
+          <div>
+            <h3>Want a quick demo request?</h3>
+            <p class="muted">Use the contact form and we’ll simulate a booking inquiry.</p>
+          </div>
+          <a class="btn" href="contact.html">Go to Contact</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="muted">© <span id="year"></span> OneCreativity. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

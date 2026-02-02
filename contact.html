@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <meta name="description" content="Contact OneCreativity — booking requests, partnerships, and support." />
+  <title>OneCreativity | Contact</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html" aria-label="OneCreativity Home">
+        <span class="brand__mark" aria-hidden="true">OC</span>
+        <span class="brand__text">OneCreativity</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+        <span class="nav-toggle__bar"></span>
+      </button>
+
+      <nav class="nav" id="site-nav" aria-label="Primary">
+        <a class="nav__link" href="index.html">Home</a>
+        <a class="nav__link" href="about.html">About</a>
+        <a class="nav__link active" href="contact.html">Contact</a>
+        <a class="btn btn--sm btn--ghost" href="contact.html">Request a Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <div class="container">
+        <h1>Contact</h1>
+        <p class="muted">Send a booking request, partnership message, or support question.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <!-- Contact card -->
+        <aside class="panel">
+          <h2 class="h3">Quick info</h2>
+          <p class="muted">
+            This page demonstrates a real platform behavior: collecting structured requests (service, budget, timeline).
+          </p>
+
+          <div class="info">
+            <div class="info__row">
+              <span class="info__k">Response time</span>
+              <span class="info__v">Within 24–48 hours</span>
+            </div>
+            <div class="info__row">
+              <span class="info__k">Request types</span>
+              <span class="info__v">Booking • Partnership • Support</span>
+            </div>
+            <div class="info__row">
+              <span class="info__k">Workflow</span>
+              <span class="info__v">Request → Review → Confirmation</span>
+            </div>
+          </div>
+
+          <div class="note">
+            <strong>Tip for presentation:</strong>
+            Explain how validation prevents bad data and improves the booking process.
+          </div>
+        </aside>
+
+        <!-- Form -->
+        <section class="panel">
+          <h2 class="h3">Send a message</h2>
+
+          <form id="contactForm" class="form" novalidate>
+            <div class="form__row">
+              <label for="name">Full name</label>
+              <input id="name" name="name" type="text" placeholder="e.g., Ezana Abebe" autocomplete="name" />
+              <small class="error" id="err-name" aria-live="polite"></small>
+            </div>
+
+            <div class="form__row">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" placeholder="e.g., you@example.com" autocomplete="email" />
+              <small class="error" id="err-email" aria-live="polite"></small>
+            </div>
+
+            <div class="form__row">
+              <label for="type">Message type</label>
+              <select id="type" name="type">
+                <option value="">Select one…</option>
+                <option value="booking">Booking request</option>
+                <option value="partnership">Partnership</option>
+                <option value="support">Support</option>
+              </select>
+              <small class="error" id="err-type" aria-live="polite"></small>
+            </div>
+
+            <div class="form__row form__row--split">
+              <div>
+                <label for="budget">Budget (ETB)</label>
+                <input id="budget" name="budget" type="number" inputmode="numeric" min="0" step="1" placeholder="e.g., 15000" />
+                <small class="error" id="err-budget" aria-live="polite"></small>
+              </div>
+
+              <div>
+                <label for="deadline">Deadline</label>
+                <input id="deadline" name="deadline" type="date" />
+                <small class="error" id="err-deadline" aria-live="polite"></small>
+              </div>
+            </div>
+
+            <div class="form__row">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Tell us what you need, references/links, deliverables, and timeline…"></textarea>
+              <small class="error" id="err-message" aria-live="polite"></small>
+            </div>
+
+            <button class="btn" type="submit">Submit</button>
+            <div class="toast" id="toast" role="status" aria-live="polite"></div>
+          </form>
+        </section>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <p class="muted">&copy; <span id="year"></span> OneCreativity. All rights reserved.</p>
+      <div class="footer__links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
